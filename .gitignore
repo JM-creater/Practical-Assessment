@@ -1,0 +1,17 @@
+# Backend (Maven / Java)
+backend/target/
+*.log
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Generated stress test file (regenerate with python sample-data/generate_large_csv.py)
+sample-data/large-15000-rows.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/

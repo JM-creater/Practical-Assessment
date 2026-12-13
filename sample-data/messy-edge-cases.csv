@@ -1,0 +1,14 @@
+﻿Referral Source,Status Date,Status,Hiring Manager,Job Title,Email,Candidate Name,Assessment Score,Phone Number
+Indeed,2026-11-10,Assessment Completed,Dana Wu,Office Assistant,alice.chen@example.com,Alice Chen,88,555-0101
+Website,12 Nov 2026,Interview Requested,,Electrician,bob.martinez@example.com,Bob Martinez,74,555-0102
+Referral,11/15/2026,Offer Sent,Mike Torres,Plumber,carol.davis@example.com,Carol Davis,92,555-0103
+Indeed,not-a-date,Send Assessment,Dana Wu,Customer Service Rep,dan.wilson@example.com,Dan Wilson,70,555-0104
+Indeed,,Interview Requested,Mike Torres,HVAC Technician,eva.brooks@example.com,Eva Brooks,81,555-0105
+Website,2026-11-18,Assessment Completed,Dana Wu,Office Assistant,frank.hill@example.com,Frank Hill,,555-0106
+Website,2026-11-18,Assessment Completed,Dana Wu,Office Assistant,frank.hill@example.com,Frank Hill,,555-0106
+Indeed,30 Nov 2026,New candidate,Mike Torres,HVAC Technician,grace.lin@example.com,Grace Lin,85,555-0107
+Indeed,20 Nov 2026,Offer Sent,Mike Torres,HVAC Technician,grace.lin@example.com,Grace Lin,85,555-0107
+Referral,11/14/2026,Assessment Completed,Dana Wu,Office Assistant,grace.lin@example.com,Grace Lin,79,555-0107
+Indeed,2026-11-11,Rejected,Mike Torres,Plumber,henry.cole@example.com,Henry Cole,60,555-0108
+Website,2026-12-10,Interview Scheduled,Dana Wu,Customer Service Rep,iris.ward@example.com,Iris Ward,90,555-0109
+Indeed,2026-11-15,Background Check,Mike Torres,HVAC Technician,jack.reed@example.com,Jack Reed,N/A,555-0110

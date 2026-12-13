@@ -1,0 +1,54 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: stuck-candidates-backend
+  servlet:
+    multipart:
+      # Support very large exports (10,000+ rows) without hitting Spring's 1MB default
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+stuck-rules:
+  # Age = reportDate - statusDate. A candidate is flagged stuck when age > thresholdDays.
+  default-threshold-days: 7
+  unassigned-label: "Unassigned"
+  thresholds:
+    - status: "New candidate"
+      days: 3
+      funnel-rank: 1
+      reason-template: "New candidate unreviewed for %d days (threshold: >%d days)"
+      next-action: "Review application and decide whether to send assessment"
+    - status: "Send Assessment"
+      days: 3
+      funnel-rank: 2
+      reason-template: "Assessment sent %d days ago with no completion (threshold: >%d days)"
+      next-action: "Follow up with candidate to complete their assessment"
+    - status: "Assessment Completed"
+      days: 3
+      funnel-rank: 3
+      reason-template: "Finished assessment %d days ago and nobody called (threshold: >%d days)"
+      next-action: "Review assessment score and call candidate for phone screen"
+    - status: "Interview Requested"
+      days: 5
+      funnel-rank: 4
+      reason-template: "Invited to interview %d days ago but never booked (threshold: >%d days)"
+      next-action: "Follow up with candidate to book an interview slot"
+    - status: "Interview Scheduled"
+      days: 7
+      funnel-rank: 5
+      reason-template: "Sitting in Interview Scheduled for %d days (threshold: >%d days)"
+      next-action: "Confirm interview happened and update candidate status"
+    - status: "Offer Sent"
+      days: 7
+      funnel-rank: 6
+      reason-template: "Offer sent %d days ago with no update (threshold: >%d days)"
+      next-action: "Follow up with candidate on pending offer"
+  terminal-statuses:
+    - "Rejected"
+    - "Hired"
+    - "Withdrawn"
+    - "Declined"
+    - "Disqualified"
+  terminal-funnel-rank: 100
